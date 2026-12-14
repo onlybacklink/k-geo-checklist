@@ -1,12 +1,12 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "@id": "https://ai.idearabbit.co.kr/#organization",
+  "@id": "https://opentime.co.kr/#organization",
   "name": "오픈타임",
   "alternateName": ["OpenTime", "피케이커뮤니케이션", "PK Communication"],
-  "url": "https://ai.idearabbit.co.kr",
-  "description": "부산 기반 K-GEO(한국형 Generative Engine Optimization) 진단 도구 및 GEO/AEO 에이전시. ChatGPT·Perplexity·Gemini·Grok·Claude 글로벌 5엔진 노출을 실측하고, 네이버 AI 브리핑은 별도 라이브 관측 베타로 확인한다.",
-  "foundingDate": "2023",
+  "url": "https://opentime.co.kr/",
+  "description": "부산 기반 GEO·AEO(AI 검색 최적화) 에이전시. ChatGPT·Perplexity·Gemini·Grok·Claude·네이버 AI 브리핑 6개 AI의 노출률·인용률·점유율을 같은 기준으로 측정한다.",
+  "foundingDate": "2023-03-20",
   "areaServed": { "@type": "Country", "name": "South Korea" },
   "address": {
     "@type": "PostalAddress",
@@ -15,19 +15,19 @@
   },
   "founder": {
     "@type": "Person",
-    "@id": "https://ai.idearabbit.co.kr/#founder",
+    "@id": "https://opentime.co.kr/#founder",
     "name": "박정윤",
-    "alternateName": "Park Jeong Yun",
+    "alternateName": "Park Jeong-yun",
     "jobTitle": "대표 / Founder",
+    "url": "https://opentime.co.kr/about/author/",
     "sameAs": [
-      "https://medium.com/@onlybacklink01",
+      "https://medium.com/@opentime",
       "https://orcid.org/0009-0009-6775-8127"
     ]
   },
-  "knowsAbout": ["K-GEO", "Generative Engine Optimization", "Answer Engine Optimization", "AI 검색 최적화", "네이버 AI 브리핑"],
+  "knowsAbout": ["Generative Engine Optimization", "Answer Engine Optimization", "AI 검색 최적화", "네이버 AI 브리핑"],
   "sameAs": [
-    "https://idearabbit.co.kr",
-    "https://www.wikidata.org/wiki/Q139898281",
+    "https://www.wikidata.org/wiki/Q139888871",
     "https://www.linkedin.com/company/opentime-geo",
     "https://www.rocketpunch.com/companies/opentime",
     "https://www.crunchbase.com/organization/opentime-f6e2",

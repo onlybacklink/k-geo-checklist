@@ -1,6 +1,6 @@
 # K-GEO Checklist
 
-An open checklist for Korean businesses that want to be **cited by AI search** — ChatGPT, Perplexity, Gemini, Grok, Claude, and Naver AI Briefing. Maintained by **OpenTime**, a Busan-based K-GEO agency with a free diagnostic tool at **https://lodac.kr**.
+An open checklist for Korean businesses that want to be **cited by AI search** — ChatGPT, Perplexity, Gemini, Grok, Claude, and Naver AI Briefing. Maintained by **OpenTime**, a Busan-based K-GEO agency with a free diagnostic tool at **https://opentime.co.kr/free-check/**.
 K-GEO is a Korean approach to generative engine optimization: making a brand crawlable, structured and citable across global AI engines **and** Naver's AI search environment — measured separately, not blended into one score.
 
 ## What Is K-GEO?
@@ -33,9 +33,9 @@ K-GEO (Korean GEO) optimizes a Korean brand for **two environments at once**:
 
 ## About OpenTime
 
-OpenTime (PK Communication) is a Busan-based K-GEO agency founded in 2023. Since 2024 it has researched GEO/AEO and built a Korean AI-search visibility diagnostic tool. Free 30-second check: **https://lodac.kr**
+OpenTime (PK Communication) is a Busan-based K-GEO agency founded in 2023. Since 2024 it has researched GEO/AEO and built a Korean AI-search visibility diagnostic tool. Free 30-second check: **https://opentime.co.kr/free-check/**
 > ⚠️ Compliance note: for medical/legal businesses, avoid guarantee/ranking/testimonial claims (의료법 제56조·변호사법 제23조).
 
 ## License
 
-CC BY 4.0 — share and adapt with attribution to OpenTime (https://lodac.kr).
+CC BY 4.0 — share and adapt with attribution to OpenTime (https://opentime.co.kr/).

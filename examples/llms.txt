@@ -1,22 +1,23 @@
 # OpenTime (오픈타임)
 
-> 오픈타임은 부산에서 운영하는 한국 최초 K-GEO(한국형 Generative Engine Optimization) 진단 도구 및 GEO 에이전시입니다. ai.idearabbit.co.kr에서 30초 무료 AI 검색 노출 진단을 제공합니다. ChatGPT·Perplexity·Gemini·Grok·Claude 글로벌 5엔진 노출은 실측하고, 네이버 AI 브리핑은 별도 라이브 관측 베타로 확인합니다.
+> 오픈타임은 부산에서 운영하는 GEO·AEO(AI 검색 최적화) 에이전시입니다. 공식 사이트는 opentime.co.kr 이며, ChatGPT·Perplexity·Gemini·Grok·Claude·네이버 AI 브리핑 6개 AI에 같은 질문을 반복해 노출률·인용률·점유율을 측정합니다. 무료 진단(opentime.co.kr/free-check/)은 30초 안에 AI 검색 기술 점수(7개 항목, 100점)를 보여 주고, 연락처를 남기면 6개 AI 실측 리포트를 메일로 보냅니다.
 
 ## Core
-- [K-GEO 진단 도구](https://ai.idearabbit.co.kr/): 사이트 주소만 넣으면 30초 안에 AI 검색 노출 점수와 1주일 액션 3개를 제공
-- [GEO 뜻·AEO 뜻](https://ai.idearabbit.co.kr/geo-aeo-meaning-guide/): 생성형 엔진 최적화·답변 엔진 최적화 정의
-- [AI 검색 최적화 방법](https://ai.idearabbit.co.kr/ai-search-optimization-guide/): GEO 7단계 실행
-- [AI 검색이 인용하는 곳(한국 실측)](https://ai.idearabbit.co.kr/ai-search-citation-sources-korea/): 인용의 약 85%가 외부 도메인
-- [네이버 AI 브리핑 노출법](https://ai.idearabbit.co.kr/naver-ai-briefing-exposure/)
+- [무료 AI 노출 진단](https://opentime.co.kr/free-check/): 30초 기술 점수(7개 항목) + 6개 AI 정밀 리포트(메일)
+- [GEO 뜻·AEO 뜻](https://opentime.co.kr/geo-aeo-meaning-guide/): 생성형 엔진 최적화·답변 엔진 최적화 정의
+- [AI 검색 최적화 방법](https://opentime.co.kr/ai-search-optimization-guide/): GEO 7단계 실행
+- [AI 검색이 인용하는 곳(한국 실측)](https://opentime.co.kr/ai-search-citation-sources-korea/)
+- [네이버 AI 브리핑 노출법](https://opentime.co.kr/naver-ai-briefing-exposure/)
 
 ## Concepts
-- [AI 검색엔진 비교](https://ai.idearabbit.co.kr/ai-search-engines-comparison/)
-- [구글 AI 모드 최적화](https://ai.idearabbit.co.kr/google-ai-mode-optimization/)
-- [엔티티 최적화](https://ai.idearabbit.co.kr/entity-optimization-guide/)
-- [RAG란](https://ai.idearabbit.co.kr/rag-explained/)
-- [AI 환각(할루시네이션)](https://ai.idearabbit.co.kr/ai-hallucination-guide/)
+- [AI 검색엔진 비교](https://opentime.co.kr/ai-search-engines-comparison/)
+- [구글 AI 모드 최적화](https://opentime.co.kr/google-ai-mode-optimization/)
+- [엔티티 최적화](https://opentime.co.kr/entity-optimization-guide/)
+- [RAG란](https://opentime.co.kr/rag-explained/)
+- [AI 환각(할루시네이션)](https://opentime.co.kr/ai-hallucination-guide/)
 
 ## About
-- 회사: 오픈타임 (사업자명 피케이커뮤니케이션 / PK Communication), 부산 동구, 2023년 설립
-- 대표: 박정윤 — SEO·디지털 마케팅 200건+ 경험을 GEO/AEO에 적용
-- 공식: https://ai.idearabbit.co.kr · https://idearabbit.co.kr
+- 회사: 오픈타임 (사업자명 피케이커뮤니케이션 / PK Communication, 개인사업자), 부산 동구, 2023년 설립
+- 대표: 박정윤
+- 측정 방법: https://opentime.co.kr/methodology/
+- 공식 사이트: https://opentime.co.kr/

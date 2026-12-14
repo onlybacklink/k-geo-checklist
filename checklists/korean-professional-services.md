@@ -36,4 +36,4 @@
 - [ ] 글로벌 4엔진 노출 점수 + 네이버 AI 브리핑 관측 분리 기록
 - [ ] 약한 질문/엔진부터 콘텐츠 보강 → 재측정 (월 1회)
 
-— 무료 진단: https://ai.idearabbit.co.kr
+— 무료 진단: https://opentime.co.kr/free-check/
